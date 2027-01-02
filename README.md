@@ -1,6 +1,10 @@
 # Database Management System (DBMg)
 
-A lightweight, command-line based database management system written in C++. This project implements a simple but functional database system that supports basic SQL-like operations. However it is not fully implemented, so except a few (a lot actually) bugs here and there.
+A lightweight, command-line based database management system written in C++. This project implements a simple but functional database system that supports basic SQL-like operations. However it is not fully implemented, so expect a few (a lot actually) bugs here and there.
+
+### Known limitations
+
+This was a learning project, and some edge cases are not handled: parsing of quoted strings with spaces, type validation on INSERT, and error recovery after malformed commands. If I continued it, I'd add a proper tokenizer and unit tests.
 
 ## Features
 
